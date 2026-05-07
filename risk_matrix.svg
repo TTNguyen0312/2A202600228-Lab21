@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="460" font-family="Arial, sans-serif">
+
+  <!-- Background -->
+  <rect width="620" height="460" fill="#ffffff"/>
+
+  <!-- Quadrant fills -->
+  <!-- Top-left: WATCH (orange) -->
+  <rect x="100" y="30" width="230" height="185" fill="#FFF3E0" rx="6"/>
+  <!-- Top-right: KILL ZONE (red) -->
+  <rect x="340" y="30" width="240" height="185" fill="#FFEBEE" rx="6"/>
+  <!-- Bottom-left: ACCEPT (gray) -->
+  <rect x="100" y="225" width="230" height="175" fill="#F5F5F5" rx="6"/>
+  <!-- Bottom-right: MITIGATE (green) -->
+  <rect x="340" y="225" width="240" height="175" fill="#E8F5E9" rx="6"/>
+
+  <!-- Quadrant borders -->
+  <rect x="100" y="30" width="230" height="185" fill="none" stroke="#DDDDDD" stroke-width="1"/>
+  <rect x="340" y="30" width="240" height="185" fill="none" stroke="#DDDDDD" stroke-width="1"/>
+  <rect x="100" y="225" width="230" height="175" fill="none" stroke="#DDDDDD" stroke-width="1"/>
+  <rect x="340" y="225" width="240" height="175" fill="none" stroke="#DDDDDD" stroke-width="1"/>
+
+  <!-- WATCH label -->
+  <text x="120" y="58" font-size="14" font-weight="bold" fill="#E65100">WATCH</text>
+  <text x="120" y="75" font-size="10" fill="#BF360C">High impact, hiếm</text>
+  <text x="120" y="89" font-size="10" fill="#BF360C" font-style="italic">Plan B sẵn sàng</text>
+
+  <!-- KILL ZONE label -->
+  <text x="360" y="58" font-size="14" font-weight="bold" fill="#C62828">KILL ZONE</text>
+  <text x="360" y="75" font-size="10" fill="#B71C1C">Mitigate ngay tuần này</text>
+  <text x="360" y="89" font-size="10" fill="#B71C1C" font-style="italic">Top priority</text>
+
+  <!-- ACCEPT label -->
+  <text x="120" y="252" font-size="14" font-weight="bold" fill="#757575">ACCEPT</text>
+  <text x="120" y="269" font-size="10" fill="#616161">Bỏ qua</text>
+  <text x="120" y="283" font-size="10" fill="#616161" font-style="italic">Quarterly review</text>
+
+  <!-- MITIGATE label -->
+  <text x="360" y="252" font-size="14" font-weight="bold" fill="#2E7D32">MITIGATE</text>
+  <text x="360" y="269" font-size="10" fill="#1B5E20">Hay xảy ra, không lớn</text>
+  <text x="360" y="283" font-size="10" fill="#1B5E20" font-style="italic">Process automation</text>
+
+  <!-- Risk: Founder Bandwidth (WATCH - top-left) -->
+  <rect x="118" y="148" width="195" height="52" fill="#FFB74D" rx="8" opacity="0.9"/>
+  <text x="215" y="167" text-anchor="middle" font-size="11" font-weight="bold" fill="#4E2600">Founder Bandwidth</text>
+  <text x="215" y="181" text-anchor="middle" font-size="10" fill="#4E2600">BD bệnh viện vs. fix Safety Layer</text>
+  <text x="215" y="194" text-anchor="middle" font-size="10" fill="#4E2600">L=3  I=4  Score=12</text>
+
+  <!-- Risk: Customer-facing AI (KILL ZONE - top-right) -->
+  <rect x="355" y="148" width="210" height="52" fill="#EF5350" rx="8" opacity="0.85"/>
+  <text x="460" y="167" text-anchor="middle" font-size="11" font-weight="bold" fill="#ffffff">Customer-facing AI</text>
+  <text x="460" y="181" text-anchor="middle" font-size="10" fill="#ffffff">AI bỏ sót ca cấp cứu</text>
+  <text x="460" y="194" text-anchor="middle" font-size="10" fill="#ffffff">L=3  I=5  Score=15</text>
+
+  <!-- Risk: Vendor (ACCEPT - bottom-left) -->
+  <rect x="118" y="315" width="195" height="52" fill="#BDBDBD" rx="8" opacity="0.9"/>
+  <text x="215" y="334" text-anchor="middle" font-size="11" font-weight="bold" fill="#212121">Vendor Risk</text>
+  <text x="215" y="348" text-anchor="middle" font-size="10" fill="#212121">OpenAI đổi pricing / rate limit</text>
+  <text x="215" y="361" text-anchor="middle" font-size="10" fill="#212121">L=2  I=2  Score=4</text>
+
+  <!-- Y-axis -->
+  <line x1="97" y1="28" x2="97" y2="402" stroke="#333" stroke-width="2"/>
+  <polygon points="97,25 93,34 101,34" fill="#333"/>
+
+  <!-- X-axis -->
+  <line x1="97" y1="402" x2="588" y2="402" stroke="#333" stroke-width="2"/>
+  <polygon points="591,402 582,398 582,406" fill="#333"/>
+
+  <!-- Axis labels -->
+  <text x="50" y="130" text-anchor="middle" font-size="11" fill="#333" transform="rotate(-90,50,130)">&gt;3 tháng</text>
+  <text x="50" y="310" text-anchor="middle" font-size="11" fill="#333" transform="rotate(-90,50,310)">&lt;1 tháng</text>
+  <text x="15" y="220" text-anchor="middle" font-size="12" font-weight="bold" fill="#333" transform="rotate(-90,15,220)">Impact (runway)</text>
+
+  <text x="215" y="425" text-anchor="middle" font-size="11" fill="#333">Low (1-2)</text>
+  <text x="460" y="425" text-anchor="middle" font-size="11" fill="#333">High (4-5)</text>
+  <text x="344" y="448" text-anchor="middle" font-size="12" font-weight="bold" fill="#333">Likelihood →</text>
+
+  <!-- Divider lines (center cross) -->
+  <line x1="100" y1="217" x2="582" y2="217" stroke="#AAAAAA" stroke-width="1.5" stroke-dasharray="5,4"/>
+  <line x1="336" y1="28" x2="336" y2="402" stroke="#AAAAAA" stroke-width="1.5" stroke-dasharray="5,4"/>
+
+</svg>
